@@ -1,0 +1,4 @@
+customer_name = input("Enter your name")
+item_name = input("Enter the item you purchased: ")
+
+print("Welcom, " + customer_name + "! You have purchased a " + item_name +".")
